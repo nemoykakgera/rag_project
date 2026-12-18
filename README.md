@@ -11,4 +11,4 @@
 4. `uvicorn app.main:app --reload`
 
 ## Эндпоинты
-- `POST /chat` — принять сообщение, вернуть ответ.
+- `POST /chat` — принять сообщение, вернуть ответ.git add README.md

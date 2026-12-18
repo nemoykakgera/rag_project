@@ -7,3 +7,7 @@ data/chroma_db/
 .venv/
 .venv_312/
 .vscode/
+.venv_tts/
+my_voice.wav 
+*.wav
+.venv_tts/
